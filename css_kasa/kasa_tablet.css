@@ -1,0 +1,87 @@
+body{
+	background-image: url("../obrazki_kasa/tapeta_kasa.webp");
+}
+
+#kontener{
+	width: 640px;
+	margin: auto;
+	text-align: center;
+}
+
+#naglowek{
+	margin-top: 20px;
+	font-size: 33px;
+}
+
+#przelicznik{
+	width: 400px;
+	height: 305px;
+	margin: 20px auto 20px auto;
+	border: 2px solid black;
+	font-size: 23px;
+	border-radius: 8px;
+	background-color: #878787;
+}
+
+.nadaj{
+	font-style: italic;
+}
+
+input[type="number"], select, input[type="submit"]{
+	margin-top: 10px;
+	font-family: arial;
+	text-align: center;
+	border-radius: 6px;
+}
+
+input[type="number"]{
+	width: 160px;
+	height: 35px;
+	font-size: 21px;
+	background-color: white;
+}
+
+select{
+	width: 330px;
+	height: 40px;
+	font-size: 18px;
+	cursor: pointer;
+	background-color: white;
+}
+
+input[type="submit"]{
+	width: 130px;
+	padding: 10px;
+	font-size: 20px;
+}
+
+input[type="submit"]:hover{
+	color: #FFCC33;
+	cursor: pointer;
+}
+
+#wylosowane{
+	margin: 10px auto 10px auto;
+	font-size: 20px;
+}
+
+#zmiana{
+	font-size: 14px;
+}
+
+#powrot{
+	margin: 15px auto 15px auto;
+	font-size: 18px;
+}
+
+#wynik{
+	margin: 25px auto 10px auto;
+	font-size: 24px;
+}
+
+#stopka{
+	margin: 25px auto 25px auto;
+	font-size: 12px;
+	font-style: italic;
+	text-shadow: 0.5px 0.5px 1px black;
+}

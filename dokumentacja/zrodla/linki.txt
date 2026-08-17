@@ -1,0 +1,8 @@
+1. Link z instrukcją NBP opisującą zasady pobierania i wykorzystywania tabel kursów walut:
+https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/instrukcja-pobierania-kursow-walut/
+
+2. Link z bazą danych NBP zawierający surowe pliki XML z historycznymi i aktualnymi kursami walut:
+https://static.nbp.pl/dane/kursy/xml/
+
+3. Link z aktualną tabelą NBP (LastC.xml) zawierającą bieżące kursy kupna i sprzedaży walut, który został wykorzystany w projekcie:
+https://static.nbp.pl/dane/kursy/xml/LastC.xml
