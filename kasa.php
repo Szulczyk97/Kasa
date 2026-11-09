@@ -1,4 +1,5 @@
 <?php
+	session_name("PROJEKT_KASA");
 	session_start();
 
 	$_SESSION["decyzja"] = false;

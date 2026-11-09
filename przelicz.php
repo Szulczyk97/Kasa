@@ -1,4 +1,5 @@
 <?php
+	session_name("PROJEKT_KASA");
 	session_start();
 
 	if($_SERVER["REQUEST_METHOD"] != "POST" || !isset($_POST["ile"]) || !isset($_POST["jakie"])){
